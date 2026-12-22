@@ -54,7 +54,7 @@ With Supabase configured, the app can store participant IDs, raw prompts, facet 
 | [src/app/](src/app/)                 | Prototype directory, six interfaces, and API routes |
 | [src/components/](src/components/)   | Shared task reminder                                |
 | [src/utils/](src/utils/)             | Telemetry and layout utilities                      |
-| [public/](public/) and [ref/](ref/)  | App assets and prototype design references          |
+| [public/](public/)                   | App assets                                          |
 
 ## Cite the paper
 
