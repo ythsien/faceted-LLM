@@ -43,8 +43,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# Local credentials and the public configuration template
 .env*
+!/.env.example
+
+# Private dissertation containing participant-level material
+/Project Report_ready v2.docx
 
 # vercel
 .vercel
